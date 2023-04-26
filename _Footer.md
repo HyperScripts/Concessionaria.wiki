@@ -1,16 +1,18 @@
 # 📂 Todas as exports do inventário
 
 ```lua
-exports['[HS]Inventory']:giveItem(player, 'donut', 100) -- elemento player, nome item, quantidade
-exports['[HS]Inventory']:takeItem(player, 'donut', 100) -- elemento player, nome item, quantidade
-exports['[HS]Inventory']:getAllItens(player) -- elemento player
-exports['[HS]Inventory']:getAllItensAccount(account) -- conta do player.
-exports['[HS]Inventory']:getItem(player, 'donut') -- elemento player, nome item.
-exports['[HS]Inventory']:getItemExists('donut') -- nome item
-exports['[HS]Inventory']:getInformations(player) -- elemento player
-exports['[HS]Inventory']:getPlayerKilos(player) -- elemento player
-exports['[HS]Inventory']:getFilterItem(player, 'drinks') -- elemento player, classe do item
-exports['[HS]Inventory']:notify_item(player, 'donut', 100, 'Recebido') -- elemento player, nome item, quantidade, nome ação.
-exports['[HS]Inventory']:closeInventory(player) -- elemento player.
-exports['[HS]Inventory']:getPesoSuportado(player, 'donut', 1) -- elemento player, nome item, quantidade
+exports['[HS]Concessionaria']:getVehiclesPlayer(player) -- elemento player.
+exports['[HS]Concessionaria']:getPlateVehicle(plate, account) -- Placa Veículo, conta do player.
+exports['[HS]Concessionaria']:GetVeiculoPrice(nome) -- Nome Veículo.
+exports['[HS]Concessionaria']:getVehiclePlayer(account) -- conta do player.
+exports['[HS]Concessionaria']:setPlateVehicle(player, account, nome, model) -- elemento player, conta do player, Nome Veículo, ID do veículo.
+exports['[HS]Concessionaria']:setStatusVehicle(player, account, nome, model, status, tipo, seguro) -- elemento player, conta do player, Nome Veículo, ID do veículo, status do veículo, Tipo("Seguro", "Recuperar"), Seguro("Sim", "Não", "Perca Total").
+exports['[HS]Concessionaria']:getVehicleName(nome, account) -- conta do player, Nome Veículo.
+exports['[HS]Concessionaria']:setVehicleID(player, id, search) -- elemento player, ID do player, Nome do Veículo.
+exports['[HS]Concessionaria']:setVehicleAcc(player, account, search) -- elemento player, conta do player, Nome do Veículo.
+exports['[HS]Concessionaria']:resetVehicleID(player, alvo) -- elemento player, elemento do alvo.
+exports['[HS]Concessionaria']:resetVehicleAcc(player, account) -- elemento player, conta do player.
+exports['[HS]Concessionaria']:takeVehicleID(player, alvo, nome) -- elemento player, elemento do alvo, Nome do veículo.
+exports['[HS]Concessionaria']:takeVehicleID(player, alvo, nome) -- elemento player, elemento do alvo, Nome do veículo.
+exports['[HS]Concessionaria']:takeVehicleID(player, alvo, nome) -- elemento player, elemento do alvo, Nome do veículo.
 ```
