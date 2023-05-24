@@ -18,7 +18,7 @@ exports['[HS]Dealership_System']:takeStockVehicle( name, stock )
 exports['[HS]Dealership_System']:takeVehicle( account, name )
 ```
 
-#💫Alguns exemplos via comando de como utilizar:
+# 💫Alguns exemplos via comando de como utilizar:
 
 ### 🌴 Comando de exemplo para obter os veículos de quem está digitando o comando:
 
@@ -27,13 +27,31 @@ addCommandHandler('obterveiculos', function( player )
      local conce = exports['[HS]Dealership_System']
      local infos = conce:getVehiclesPlayer( player )
      if infos then
+          iprint( 'Estes são os seus veículos:' )
           for i = 1, #infos do
                local nome_veiculo = infos[ i ]['name']
-               iprint( 'Estes são os seus veículos:' )
                iprint( nome_veiculo )
           end
      else
           iprint('Você não possui veículos.')
+     end
+end)
+```
+
+### 🌴 Comando de exemplo para obter as informações do veículo da config da concessionária:
+
+```lua
+addCommandHandler('veiculoconfig', function( player )
+     local conce = exports['[HS]Dealership_System']
+     local config = conce:getVehicleConfig( 'lancer', 'carros' )
+     if config then
+          iprint('Aqui algumas informações da config do veículo: ')
+          iprint('Nome do veículo: ', config['name'])
+          iprint('Descrição do veículo: ', config['desc'])
+          iprint('Modelo do veículo: ', config['model'])
+          iprint('Peso do porta malas do veículo: ', config['trunk'])
+     else
+          iprint('Este veículo não possui registro em nossa configuração do sistema.')
      end
 end)
 ```
