@@ -1,4 +1,4 @@
-# 📂![](https://cdn.discordapp.com/attachments/692851801233293442/1111052216946667550/HYPE_LOGO.gif) Todas as exports do inventário
+# 📂![](https://cdn.discordapp.com/attachments/692851801233293442/1111052216946667550/HYPE_LOGO.gif) Todas as exports do sistema de concessionária:
 
 ```lua
 exports['[HS]Dealership_System']:getVehiclesPlayer( player )
@@ -56,5 +56,16 @@ addCommandHandler('veiculoconfig', function( player )
 end)
 ```
 
+### 🌴 Comando de exemplo para alterar os valores de stock do veículo:
+
+```lua
+addCommandHandler('setarstock', function( player, _, name, stock )
+     if tostring(name) and tonumber(stock) then
+          local conce = exports['[HS]Dealership_System']
+          conce:setStockVehicle( tostring(name), tonumber(stock) )
+          iprint('Você setou o stock do veículo '..name..' para '..stock..' de stock.')
+     end
+end)
+```
 
 ![BANNER DSICORD - HYPER - BY SANTZZ](https://github.com/HyperScripts/Concessionaria/assets/111307220/68dd4390-024a-423d-9c61-20bd0848dc1e)
