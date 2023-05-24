@@ -112,5 +112,3 @@ addCommandHandler('lockpick', function( player )
      end
 end)
 ```
-
-![BANNER DSICORD - HYPER - BY SANTZZ](https://github.com/HyperScripts/Concessionaria/assets/111307220/68dd4390-024a-423d-9c61-20bd0848dc1e)
