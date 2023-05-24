@@ -80,4 +80,23 @@ addCommandHandler('setarveiculo', function( player, _, name, dias )
 end)
 ```
 
+### 🌴 Comando de exemplo para alterar o status do veículo pelo nome e modelo:
+
+```lua
+addCommandHandler('setstatusguardado', function( player )
+     local conce = exports['[HS]Dealership_System']
+     conce:setSpawnStatus( player, 'lancer', 'Guardado', 490 )
+end)
+
+addCommandHandler('setstatuspercatotal', function( player )
+     local conce = exports['[HS]Dealership_System']
+     conce:setSpawnStatus( player, 'lancer', 'Perca total', 490 )
+end)
+
+addCommandHandler('setstatusapreendida', function( player )
+     local conce = exports['[HS]Dealership_System']
+     conce:setSpawnStatus( player, 'lancer', 'Apreendida', 490 )
+end)
+```
+
 ![BANNER DSICORD - HYPER - BY SANTZZ](https://github.com/HyperScripts/Concessionaria/assets/111307220/68dd4390-024a-423d-9c61-20bd0848dc1e)
