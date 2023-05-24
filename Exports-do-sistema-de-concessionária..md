@@ -99,4 +99,18 @@ addCommandHandler('setstatusapreendida', function( player )
 end)
 ```
 
+### 🌴 Comando de exemplo para utilizar a lockpick:
+
+```lua
+addCommandHandler('lockpick', function( player )
+     local lockpick = exports['[HS]System_lockpick']
+     if not lockpick:getUsageLockpick( player ) then
+          lockpick:uselockpick( player, 3, 5, 1000 )-- elemento, chances, timer, format.
+          iprint('lockpick utilizada com sucesso.')
+     else
+          iprint('Aguarde um tempo para utilizar novamente.')
+     end
+end)
+```
+
 ![BANNER DSICORD - HYPER - BY SANTZZ](https://github.com/HyperScripts/Concessionaria/assets/111307220/68dd4390-024a-423d-9c61-20bd0848dc1e)
