@@ -68,4 +68,16 @@ addCommandHandler('setarstock', function( player, _, name, stock )
 end)
 ```
 
+### 🌴 Comando de exemplo para setar veículo vip em quem digitou o comando:
+
+```lua
+addCommandHandler('setarveiculo', function( player, _, name, dias )
+     if tostring( name ) and tonumber( dias ) then
+          local conce = exports['[HS]Dealership_System']
+          conce:setVehicleVip( getAccountName(getPlayerAccount( player )), tostring( name ), 'PLACA', 'carros', 490, tonumber( dias ))
+          iprint('Você setou o veículo vip com sucesso e irá expirar em '..dias..' dias.')
+     end
+end)
+```
+
 ![BANNER DSICORD - HYPER - BY SANTZZ](https://github.com/HyperScripts/Concessionaria/assets/111307220/68dd4390-024a-423d-9c61-20bd0848dc1e)
