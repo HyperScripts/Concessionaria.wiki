@@ -16,7 +16,7 @@ exports['[HS]Dealership_System']:setVehicleInfos( player, name, vehicle )
 exports['[HS]Dealership_System']:setUpdateVehicle( player, name, colum, info )
 exports['[HS]Dealership_System']:takeStockVehicle( name, stock )
 exports['[HS]Dealership_System']:takeVehicle( account, name )
-getElementData(vehicle, 'HS:data') or false
+getElementData(vehicle, 'HS:data') or false -- Elementdata do veículo da conce, neste data terá todas as informações do banco de dados referente ao veículo.
 ```
 
 # 💫Alguns exemplos via comando de como utilizar:
